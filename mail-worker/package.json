@@ -10,7 +10,7 @@
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-pool-workers": "^0.7.5",
-		"vitest": "~3.0.7",
+		"vitest": "~4.1.11",
 		"wrangler": "^4.7.0"
 	},
 	"dependencies": {
